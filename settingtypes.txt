@@ -1,0 +1,2 @@
+ai_oracle.url (URL API Ollama) string http://localhost:11434
+ai_oracle.model (Modello LLM) string llama3.2:1b
